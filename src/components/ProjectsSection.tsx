@@ -16,6 +16,15 @@ type Project = {
 
 const PROJECTS: Project[] = [
   {
+    name: 'Voyage Profitability',
+    category: 'Data · Open source',
+    desc: 'What does each ship really earn per day? Daily earnings (TCE) per vessel and route for a 10-ship fleet, fuel price sensitivity, and data-quality checks that catch a double-booked fuel invoice before it reaches the report. Simulated data, 4 tests.',
+    stack: ['SQL', 'DuckDB', 'Python', 'pytest', 'Power BI'],
+    href: 'https://github.com/Ankitsingh1709/voyage-profitability',
+    cta: 'View Code',
+    images: ['/projects/voyage-2.png', '/projects/voyage-3.png', '/projects/voyage-1.png'],
+  },
+  {
     name: 'Reflect.ai',
     category: 'Live · GenAI app',
     desc: 'AI journal with Gemini replies, search by meaning over past entries, a four-model fallback and safety handling for distressing entries. Built for the Google Cloud Gen AI ideathon.',
@@ -44,6 +53,7 @@ const PROJECTS: Project[] = [
   },
 ];
 
+const fit = (src: string) => (src.endsWith('.png') ? 'object-contain bg-white p-3' : 'object-cover object-left-top');
 const ROUNDED = 'rounded-[40px] sm:rounded-[50px] md:rounded-[60px]';
 
 function Card({ project, index, progress }: { project: Project; index: number; progress: MotionValue<number> }) {
@@ -77,11 +87,11 @@ function Card({ project, index, progress }: { project: Project; index: number; p
           <Built agent="agent/design" color={AGENT_COLORS[3]} className="w-full">
           <div className="flex gap-3 sm:gap-4">
             <div className="flex w-[40%] flex-col gap-3 sm:gap-4">
-              <img src={project.images[0]} alt={`${project.name} screenshot`} className={`w-full object-cover object-left-top ${ROUNDED}`} style={{ height: 'clamp(130px, 16vw, 230px)' }} />
-              <img src={project.images[1]} alt={`${project.name} screenshot`} className={`w-full object-cover object-left-top ${ROUNDED}`} style={{ height: 'clamp(160px, 22vw, 340px)' }} />
+              <img src={project.images[0]} alt={`${project.name} screenshot`} className={`w-full ${fit(project.images[0])} ${ROUNDED}`} style={{ height: 'clamp(130px, 16vw, 230px)' }} />
+              <img src={project.images[1]} alt={`${project.name} screenshot`} className={`w-full ${fit(project.images[1])} ${ROUNDED}`} style={{ height: 'clamp(160px, 22vw, 340px)' }} />
             </div>
             <div className="relative w-[60%]">
-              <img src={project.images[2]} alt={`${project.name} screenshot`} className={`absolute inset-0 h-full w-full object-cover object-left-top ${ROUNDED}`} />
+              <img src={project.images[2]} alt={`${project.name} screenshot`} className={`absolute inset-0 h-full w-full ${fit(project.images[2])} ${ROUNDED}`} />
             </div>
           </div>
           </Built>

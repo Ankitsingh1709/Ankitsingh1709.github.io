@@ -3,7 +3,7 @@ import AnimatedText from './AnimatedText';
 import { ContactButton, LINKEDIN } from './Buttons';
 
 const TEXT =
-  "I'm Ankit, and I solve problems with data. My data journey started in India and brought me to Germany, where I've worked with Daimler Truck, Bosch, Stellantis and PMI. Sometimes the data I was given didn't answer the right business question, sometimes nobody fully trusted it, and sometimes good data never turned into insight. That's where I come in. SQL, Python, Power BI, dbt, Fabric and BigQuery are tools to me, not medals. I learn what the problem needs, then deliver. At PMI that meant building data-quality checks across 70+ markets and 5+ vendors, fixing a problem that had kept coming back for three years, ever since vendor files moved to a new Snowflake and AWS pipeline. I'm based in Frankfurt and hold an EU Blue Card.";
+  "I'm Ankit, and I solve problems with data. My data journey started in India and brought me to Germany, where I've worked with Daimler Truck, Bosch, Stellantis and PMI. Sometimes the data I was given didn't answer the right business question, sometimes nobody fully trusted it, and sometimes good data never turned into insight. That's where I come in. SQL, Python, Power BI, dbt, Fabric and BigQuery are tools to me, not medals. I learn what the problem needs, then deliver. At PMI that meant building data-quality checks across 70+ markets and 5+ vendors, fixing a problem that had kept coming back for three years, ever since vendor files moved to a new Snowflake and AWS pipeline. I'm based in Frankfurt and have a valid work permit for Germany.";
 
 // Verbatim from LinkedIn recommendations (Oct 2026). Do not paraphrase.
 const QUOTES = [

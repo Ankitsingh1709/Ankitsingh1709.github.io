@@ -1,7 +1,7 @@
 import { AGENT_COLORS, Built } from './AgentBuild';
 
 const EDUCATION = [
-  { title: 'MBA, Business Administration', place: 'Hochschule Hof, Germany', date: '2021 – 2023' },
+  { title: 'MBA and Engineering', place: 'Hochschule Hof, Germany', date: '2024' },
   { title: 'B.E. Electrical Engineering', place: 'Rajiv Gandhi Technical University, India', date: '2018' },
 ];
 
@@ -12,7 +12,6 @@ const CERTS = [
     date: '2023',
     href: 'https://learn.microsoft.com/en-us/users/ankitsingh-4978/credentials/f0d9e4c1f763cd6b',
   },
-  { title: 'Fabric Analytics Engineer (DP-600)', place: 'Microsoft · exam scheduled', date: 'Nov 2026' },
   {
     title: 'Azure AI Fundamentals (AI-900)',
     place: 'Microsoft',

@@ -20,6 +20,27 @@ const DA_REPO = `${GITHUB}/Data_Analyst_Portfolio_projects`;
 
 const PROJECTS: Project[] = [
   {
+    name: 'Finance data product',
+    summary: 'Revenue, cost and profitability for a 4-market business on simulated data, with a weekly P&L and a ledger reconciliation that found all 3 planted problems.',
+    types: ['SQL', 'Python & ML'],
+    stack: ['DuckDB SQL', 'Python', 'pytest', 'Databricks'],
+    href: `${GITHUB}/finance-data-product`,
+  },
+  {
+    name: 'CRM A/B test with a global holdout',
+    summary: 'Incrementality against a 10% holdout, sample-ratio check and CUPED, showing last-click attribution overstates the effect about 2.2x. Simulated data.',
+    types: ['Python & ML'],
+    stack: ['Python', 'scipy', 'pandas'],
+    href: `${GITHUB}/crm-holdout-ab-test`,
+  },
+  {
+    name: 'Manufacturing plan vs actual (dbt)',
+    summary: 'Staging and mart layers with 18 data tests and a unit test that found a renamed column and a week-boundary error.',
+    types: ['SQL', 'BI & Dashboards'],
+    stack: ['dbt', 'SQL', 'DuckDB', 'Snowflake'],
+    href: `${GITHUB}/dbt-manufacturing`,
+  },
+  {
     name: 'Mirra: AI Visibility Audit',
     summary: 'Scrapes a brand’s web presence, asks 4 models how they see the brand, scores it 0–100 on 5 criteria and exports a PDF report.',
     types: ['GenAI'],
@@ -73,7 +94,7 @@ const PROJECTS: Project[] = [
     summary: 'Source-to-target mappings and transformation logic for backlog and inventory, with Power BI for planning.',
     types: ['BI & Dashboards', 'SQL'],
     stack: ['PostgreSQL', 'dbt', 'Python', 'Power BI'],
-    href: LINKEDIN,
+    href: `${DA_REPO}/tree/main/Manufacturing%20Data%20Analysis%20(ETL%20pipeline)`,
   },
   {
     name: 'Retail customer retention',
