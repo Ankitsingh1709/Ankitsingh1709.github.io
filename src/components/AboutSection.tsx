@@ -1,8 +1,11 @@
 import { AGENT_COLORS, Built } from './AgentBuild';
 import { ContactButton, LINKEDIN } from './Buttons';
 
-const TEXT =
-  "I'm Ankit, and I solve problems with data. My data journey started in India and brought me to Germany, where I've worked with Daimler Truck, Bosch, Stellantis and PMI. Sometimes the data I was given didn't answer the right business question, sometimes nobody fully trusted it, and sometimes good data never turned into insight. That's where I come in. SQL, Python, Power BI, dbt, Fabric and BigQuery are tools to me, not medals. I learn what the problem needs, then deliver. At PMI that meant building data-quality checks across 70+ markets and 5+ vendors, fixing a problem that had kept coming back for three years, ever since vendor files moved to a new Snowflake and AWS pipeline. I'm based in Frankfurt and have a valid work permit for Germany.";
+const TEXT = [
+  "I'm Ankit, and I get excited when data shows something nobody expected. My path started in India and brought me to Germany, where I've worked with Daimler Truck, Bosch, Stellantis and now PMI. The problem I keep running into is numbers people don't trust. At PMI, vendor files from 70+ markets had been arriving late or wrong for three years, so I built the data-quality checks and alerts that cut late submissions by 70%.",
+  "Before I write a single query, I sit down with the stakeholders and pin down three things: why this matters now, what a good result looks like, and what is off the table. The how comes after that. The part I enjoy most is the analysis itself: finding the pattern, and forecasting what comes next.",
+  "Outside work you'll find me at the gym, playing guitar, drawing, or out on a long walk. I like learning something new and hard, whether it's a technology or a skill. I'm based in Frankfurt and have a valid work permit for Germany.",
+];
 
 // Verbatim from LinkedIn recommendations (Oct 2026). Do not paraphrase.
 const QUOTES = [
@@ -35,9 +38,11 @@ export default function AboutSection() {
               About me
             </h2>
           </Built>
-          <p className="max-w-[680px] text-center font-medium leading-relaxed text-[#D7E2EA]" style={{ fontSize: 'clamp(1rem, 2vw, 1.35rem)' }}>
-            {TEXT}
-          </p>
+          <div className="flex max-w-[680px] flex-col gap-6 text-center font-medium leading-relaxed text-[#D7E2EA]" style={{ fontSize: 'clamp(1rem, 2vw, 1.35rem)' }}>
+            {TEXT.map((para) => (
+              <p key={para.slice(0, 24)}>{para}</p>
+            ))}
+          </div>
         </div>
         <div className="grid grid-cols-2 gap-x-10 gap-y-8 sm:gap-x-16 md:grid-cols-4">
           {STATS.map((s, i) => (
