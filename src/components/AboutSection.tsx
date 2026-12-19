@@ -2,9 +2,9 @@ import { AGENT_COLORS, Built } from './AgentBuild';
 import { ContactButton, LINKEDIN } from './Buttons';
 
 const TEXT = [
-  "I'm Ankit, and I get excited when data shows something nobody expected. My path started in India and brought me to Germany, where I've worked with Daimler Truck, Bosch, Stellantis and now PMI. The problem I keep running into is numbers people don't trust. At PMI, vendor files from 70+ markets had been arriving late or wrong for three years, so I built the data-quality checks and alerts that cut late submissions by 70%.",
-  "Before I write a single query, I sit down with the stakeholders and pin down three things: why this matters now, what a good result looks like, and what is off the table. The how comes after that. The part I enjoy most is the analysis itself: finding the pattern, and forecasting what comes next.",
-  "Outside work you'll find me at the gym, playing guitar, drawing, or out on a long walk. I like learning something new and hard, whether it's a technology or a skill. I'm based in Frankfurt and have a valid work permit for Germany.",
+  "I'm Ankit, a data analyst in Frankfurt. I started working with data in India, moved to Germany, and have since worked at Daimler Truck, Bosch, Stellantis and now PMI. A lot of my work has been fixing data that people didn't trust. At PMI, vendor files from 70+ markets had been arriving late or wrong for three years. I built data-quality checks and alerts, and late submissions dropped by 70%.",
+  "When a new project lands, I first talk to the people who asked for it. Why do they need it, and why now? What would count as a good result? What can't we touch? Once that's clear, I work out the method. What I enjoy most is the analysis: digging until something unexpected shows up, and building forecasts.",
+  "Away from work I go to the gym, play guitar, draw and take long walks. I also like picking up new technologies, mostly because I enjoy a challenge. I have a valid work permit for Germany.",
 ];
 
 // Verbatim from LinkedIn recommendations (Oct 2026). Do not paraphrase.
