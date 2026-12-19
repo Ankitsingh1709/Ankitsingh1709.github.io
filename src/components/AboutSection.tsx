@@ -41,28 +41,6 @@ export default function AboutSection() {
             className="max-w-[680px] text-center font-medium leading-relaxed text-[#D7E2EA]"
             style={{ fontSize: 'clamp(1rem, 2vw, 1.35rem)' }}
           />
-          <div className="grid max-w-[960px] gap-10 md:grid-cols-2 md:gap-14">
-            {QUOTES.map((q, i) => (
-              <Built key={q.name} agent="agent/review" color={AGENT_COLORS[2 + i]} delay={0.3 + i * 0.3} className="w-full">
-                <figure className="text-center text-[#D7E2EA]">
-                  <blockquote className="font-light italic leading-relaxed" style={{ fontSize: 'clamp(0.95rem, 1.6vw, 1.15rem)' }}>
-                    &ldquo;{q.text}&rdquo;
-                  </blockquote>
-                  <figcaption className="mt-3 text-xs uppercase tracking-widest text-[#D7E2EA]/60 sm:text-sm">
-                    {q.name} · {q.role}
-                  </figcaption>
-                </figure>
-              </Built>
-            ))}
-          </div>
-          <a
-            href={`${LINKEDIN}/details/recommendations/`}
-            target="_blank"
-            rel="noreferrer"
-            className="-mt-4 text-xs font-medium uppercase tracking-widest text-[#D7E2EA]/70 underline-offset-4 transition-colors hover:text-[#D7E2EA] hover:underline sm:-mt-6 sm:text-sm"
-          >
-            Read full recommendations on LinkedIn ↗
-          </a>
         </div>
         <div className="grid grid-cols-2 gap-x-10 gap-y-8 sm:gap-x-16 md:grid-cols-4">
           {STATS.map((s, i) => (
@@ -75,6 +53,39 @@ export default function AboutSection() {
               </div>
             </Built>
           ))}
+        </div>
+        <div className="flex w-full max-w-[1040px] flex-col items-center gap-10 sm:gap-12">
+          <Built agent="agent/review" color={AGENT_COLORS[2]}>
+            <h3 className="hero-heading text-center font-black uppercase leading-none tracking-tight" style={{ fontSize: 'clamp(2rem, 6vw, 72px)' }}>
+              What people say
+            </h3>
+          </Built>
+          <div className="grid w-full gap-6 md:grid-cols-2 md:gap-8">
+            {QUOTES.map((q, i) => (
+              <Built key={q.name} agent="agent/review" color={AGENT_COLORS[2 + i]} delay={0.3 + i * 0.3} className="h-full w-full">
+                <figure className="flex h-full flex-col rounded-3xl border border-[#D7E2EA]/20 bg-[#D7E2EA]/[0.04] p-7 text-left text-[#D7E2EA] sm:p-10">
+                  <span aria-hidden="true" className="hero-heading font-black leading-none" style={{ fontSize: 'clamp(4rem, 8vw, 6rem)', height: '0.55em' }}>
+                    &ldquo;
+                  </span>
+                  <blockquote className="mt-6 font-medium leading-snug" style={{ fontSize: 'clamp(1.2rem, 2.2vw, 1.6rem)' }}>
+                    {q.text}
+                  </blockquote>
+                  <figcaption className="mt-auto pt-8">
+                    <span className="block text-base font-semibold sm:text-lg">{q.name}</span>
+                    <span className="block text-sm text-[#D7E2EA]/60 sm:text-base">{q.role}</span>
+                  </figcaption>
+                </figure>
+              </Built>
+            ))}
+          </div>
+          <a
+            href={`${LINKEDIN}/details/recommendations/`}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-full border border-[#D7E2EA]/40 px-6 py-3 text-sm font-medium uppercase tracking-widest text-[#D7E2EA] transition-colors hover:bg-[#D7E2EA] hover:text-[#0C0C0C]"
+          >
+            Read full recommendations on LinkedIn ↗
+          </a>
         </div>
         <ContactButton>Let&apos;s talk</ContactButton>
       </div>
