@@ -7,6 +7,12 @@ const EDUCATION = [
 
 const CERTS = [
   {
+    title: 'Fabric Analytics Engineer (DP-600)',
+    place: 'Microsoft',
+    date: 'Dec 2026',
+    href: 'https://learn.microsoft.com/en-us/users/ankitsingh-4978/credentials/certification/fabric-analytics-engineer-associate?tab=credentials-tab',
+  },
+  {
     title: 'Power BI Data Analyst (PL-300)',
     place: 'Microsoft · renewed 2026',
     date: '2023',
