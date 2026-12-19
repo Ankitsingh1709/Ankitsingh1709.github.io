@@ -36,7 +36,7 @@ function List({ heading, items }: { heading: string; items: Item[] }) {
 
 export default function EducationSection() {
   return (
-    <section className="relative z-20 -mt-10 rounded-t-[40px] bg-white px-5 py-20 text-[#0C0C0C] sm:-mt-12 sm:rounded-t-[50px] sm:px-8 sm:py-24 md:-mt-14 md:rounded-t-[60px] md:px-10 md:py-32">
+    <section id="education" className="relative z-20 -mt-10 rounded-t-[40px] bg-white px-5 py-20 text-[#0C0C0C] sm:-mt-12 sm:rounded-t-[50px] sm:px-8 sm:py-24 md:-mt-14 md:rounded-t-[60px] md:px-10 md:py-32">
       <Built agent="agent/verify" color={AGENT_COLORS[4]} className="mx-auto mb-16 w-fit sm:mb-20">
         <h2 className="text-center font-black uppercase leading-none tracking-tight" style={{ fontSize: 'clamp(2.5rem, 9vw, 130px)' }}>
           Education
