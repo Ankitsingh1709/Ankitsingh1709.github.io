@@ -1,5 +1,4 @@
 import { AGENT_COLORS, Built } from './AgentBuild';
-import AnimatedText from './AnimatedText';
 import { ContactButton, LINKEDIN } from './Buttons';
 
 const TEXT =
@@ -36,11 +35,9 @@ export default function AboutSection() {
               About me
             </h2>
           </Built>
-          <AnimatedText
-            text={TEXT}
-            className="max-w-[680px] text-center font-medium leading-relaxed text-[#D7E2EA]"
-            style={{ fontSize: 'clamp(1rem, 2vw, 1.35rem)' }}
-          />
+          <p className="max-w-[680px] text-center font-medium leading-relaxed text-[#D7E2EA]" style={{ fontSize: 'clamp(1rem, 2vw, 1.35rem)' }}>
+            {TEXT}
+          </p>
         </div>
         <div className="grid grid-cols-2 gap-x-10 gap-y-8 sm:gap-x-16 md:grid-cols-4">
           {STATS.map((s, i) => (
