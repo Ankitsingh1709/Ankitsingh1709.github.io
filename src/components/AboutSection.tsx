@@ -2,7 +2,7 @@ import { AGENT_COLORS, Built } from './AgentBuild';
 import { ContactButton, LINKEDIN } from './Buttons';
 
 const TEXT = [
-  "I'm Ankit, a data analyst in Frankfurt. I started working with data in India, moved to Germany, and have since worked at Daimler Truck, Bosch, Stellantis and now PMI. A lot of my work has been fixing data that people didn't trust. At PMI, vendor files from 70+ markets had been arriving late or wrong for three years. I built data-quality checks and alerts, and late submissions dropped by 70%.",
+  "I'm Ankit. I started working with data in India, moved to Germany, and have since worked at Daimler Truck, Bosch, Stellantis and now PMI. A lot of my work has been fixing data that people didn't trust. At PMI, vendor files from 70+ markets had been arriving late or wrong for three years. I built data-quality checks and alerts, and late submissions dropped by 70%.",
   "When a new project lands, I first talk to the people who asked for it. Why do they need it, and why now? What would count as a good result? What can't we touch? Once that's clear, I work out the method. What I enjoy most is the analysis: digging until something unexpected shows up, and building forecasts.",
   "Away from work I go to the gym, play guitar, draw and take long walks. I also like picking up new technologies, mostly because I enjoy a challenge. I have a valid work permit for Germany.",
 ];
