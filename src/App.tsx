@@ -3,6 +3,7 @@ import MarqueeSection from './components/MarqueeSection';
 import AboutSection from './components/AboutSection';
 import ExperienceSection from './components/ExperienceSection';
 import ProjectsSection from './components/ProjectsSection';
+import CertificationsSection from './components/CertificationsSection';
 import EducationSection from './components/EducationSection';
 import ContactSection from './components/ContactSection';
 
@@ -14,6 +15,7 @@ export default function App() {
       <AboutSection />
       <ExperienceSection />
       <ProjectsSection />
+      <CertificationsSection />
       <EducationSection />
       <ContactSection />
     </main>

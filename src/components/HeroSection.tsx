@@ -7,15 +7,22 @@ import { ContactButton } from './Buttons';
 export default function HeroSection() {
   return (
     <section className="relative flex h-screen flex-col" style={{ overflowX: 'clip' }}>
-      <nav className="relative z-30 flex justify-between px-6 pt-6 md:px-10 md:pt-8">
-        {['About', 'Experience', 'Projects', 'Contact'].map((label, i) => (
+      <nav className="relative z-30 flex justify-between gap-2 px-4 pt-6 sm:px-6 md:px-10 md:pt-8">
+        {['About', 'Experience', 'Projects', 'Certifications', 'Contact'].map((label, i) => (
           <Built key={label} agent="agent/nav" color={AGENT_COLORS[(i + 1) % AGENT_COLORS.length]} delay={0.15 + i * 0.12}>
           <a
             key={label}
             href={`#${label.toLowerCase()}`}
-            className="text-sm font-medium uppercase tracking-wider text-[#D7E2EA] transition-opacity duration-200 hover:opacity-70 md:text-lg lg:text-[1.4rem]"
+            className="text-xs font-medium uppercase tracking-wide text-[#D7E2EA] sm:text-sm sm:tracking-wider transition-opacity duration-200 hover:opacity-70 md:text-lg lg:text-[1.4rem]"
           >
-            {label}
+            {label === 'Certifications' ? (
+              <>
+                <span className="sm:hidden">Certs</span>
+                <span className="hidden sm:inline">{label}</span>
+              </>
+            ) : (
+              label
+            )}
           </a>
           </Built>
         ))}
