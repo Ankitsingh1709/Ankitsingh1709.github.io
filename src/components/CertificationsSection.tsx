@@ -15,6 +15,7 @@ const CERTS: Cert[] = [
     title: 'Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)',
     issuer: 'Microsoft',
     date: 'Dec 2026',
+    image: 'certs/dp-600.jpg',
     verify: `${MS}certification/fabric-analytics-engineer-associate?tab=credentials-tab`,
   },
   {
