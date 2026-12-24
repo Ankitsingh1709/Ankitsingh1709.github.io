@@ -16,7 +16,7 @@ const CERTS: Cert[] = [
     issuer: 'Microsoft',
     date: 'Dec 2026',
     image: 'certs/dp-600.jpg',
-    verify: `${MS}certification/fabric-analytics-engineer-associate?tab=credentials-tab`,
+    verify: 'https://learn.microsoft.com/api/credentials/share/en-us/Ankitsingh-4978/E09BC38738F090CF?sharingId=C4FE623D418D3061',
   },
   {
     title: 'Microsoft Certified: Power BI Data Analyst Associate (PL-300)',
